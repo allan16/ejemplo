@@ -1,0 +1,8 @@
+Instrucciones de uso del sistema:
+
+1.- Descargar el proyecto:
+2.- correr la migración con el comando "php artisan migrate"
+3.- correr el comando personalizado con el comando "php artisan app:obtener-temperatura Monterrey" donde la palabra monterrey puede ser Tampico o Monterrey
+4.- abrir en el navegador la pagina "localhost/ejemplo/public/temperatura/Monterrey" para ejecutarlo desde el navegador
+5.- Si se utiliza postman poner la url "localhost/ejemplo/public/temperatura/Monterrey" para acceder a la información
+
